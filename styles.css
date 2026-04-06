@@ -1,0 +1,108 @@
+:root {
+  --primary: #f2055c;
+  --secondary: #0468bf;
+  --green: #038c3e;
+  --accent: #7ba05b;
+  --bg: #ffffff;
+  --text: #1b2340;
+  --panel: #0f1722;
+  --panel-text: #dff7ea;
+  --line: #2d3f56;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: "Outfit", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at 20% 20%, rgba(242, 5, 92, 0.1), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(4, 104, 191, 0.1), transparent 40%),
+    var(--bg);
+  color: var(--text);
+}
+
+.coming-soon {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  gap: 12px;
+  padding: 24px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 8vw, 5rem);
+  line-height: 1;
+  color: var(--primary);
+}
+
+p {
+  margin: 0;
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  color: var(--secondary);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.launch-panel {
+  margin-top: 14px;
+  background: var(--panel);
+  color: var(--panel-text);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+  min-width: min(560px, 92vw);
+  box-shadow: 0 16px 40px rgba(16, 22, 34, 0.25);
+}
+
+.launch-date {
+  color: #9ab8d7;
+  font-size: 0.95rem;
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+.launch-status {
+  margin-top: 10px;
+  color: #7ef0b2;
+  font-family: "Courier New", monospace;
+  font-size: clamp(1.3rem, 3.5vw, 2rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.count-grid {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.count-grid div {
+  background: #121f2d;
+  border: 1px solid #223142;
+  border-radius: 10px;
+  padding: 10px 6px;
+}
+
+.count-grid span {
+  display: block;
+  font-family: "Courier New", monospace;
+  font-size: clamp(1.1rem, 3vw, 1.6rem);
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.count-grid small {
+  display: block;
+  margin-top: 2px;
+  color: #9ab8d7;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
