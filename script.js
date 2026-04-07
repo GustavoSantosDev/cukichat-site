@@ -1,4 +1,4 @@
-const launchDate = new Date("2026-12-21T00:00:00-07:00");
+const launchDate = new Date("2026-11-24T00:00:00-07:00");
 
 const statusEl = document.getElementById("launch-status");
 const daysEl = document.getElementById("days");
